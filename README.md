@@ -1,2 +1,0 @@
-# python19
-ASSIGNMENT19
